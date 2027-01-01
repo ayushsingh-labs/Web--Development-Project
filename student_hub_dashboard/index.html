@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Hub | Productivity Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#"><span class="brand-mark">S</span><span>student<span class="brand-light">hub</span></span></a>
+      <p class="nav-label">MENU</p>
+      <nav class="nav">
+        <a class="nav-link active" href="#overview"><span>▦</span> Overview</a>
+        <a class="nav-link" href="#timetable"><span>▤</span> My Timetable</a>
+        <a class="nav-link" href="#assignments"><span>✓</span> Assignments <b class="nav-count">3</b></a>
+        <a class="nav-link" href="#exams"><span>◷</span> Exams</a>
+        <a class="nav-link" href="#notes"><span>▧</span> My Notes</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="tip-card">
+          <div class="tip-icon">✦</div>
+          <h3>Keep it up!</h3>
+          <p>Small steps every day lead to big results.</p>
+        </div>
+        <div class="profile">
+          <div class="avatar">AS</div>
+          <div><strong>Ayush Singh</strong><small>B.Tech · CSE</small></div>
+          <span class="more">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content" id="overview">
+      <header class="topbar">
+        <div class="mobile-brand">✦ Student Hub</div>
+        <div class="breadcrumb">Workspace <span>/</span> <strong>Overview</strong></div>
+        <div class="top-actions"><span class="today-pill">● Monday, 21 December</span><button class="icon-button" aria-label="Notifications">♧</button></div>
+      </header>
+
+      <section class="welcome">
+        <div>
+          <p class="eyebrow">MONDAY MOTIVATION ✨</p>
+          <h1>Good afternoon, Ayush!</h1>
+          <p class="subheading">Ready to make today productive? Here's your study overview.</p>
+        </div>
+        <div class="welcome-art" aria-hidden="true"><span class="sun">✦</span><span class="art-book">▱</span><span class="art-circle"></span></div>
+      </section>
+
+      <section class="stats-grid" aria-label="Productivity statistics">
+        <article class="stat-card"><div class="stat-top"><span>Tasks completed</span><span class="stat-icon purple">✓</span></div><h2>08 <small>/ 12</small></h2><div class="progress"><span style="width:67%"></span></div><p>67% of your weekly goal</p></article>
+        <article class="stat-card"><div class="stat-top"><span>Study hours</span><span class="stat-icon orange">◷</span></div><h2>18.5 <small>hrs</small></h2><div class="progress orange-progress"><span style="width:74%"></span></div><p>74% of your weekly target</p></article>
+        <article class="stat-card"><div class="stat-top"><span>Current streak</span><span class="stat-icon green">♨</span></div><h2>05 <small>days</small></h2><div class="streak-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><p>You're building a habit!</p></article>
+      </section>
+
+      <div class="content-grid">
+        <section class="panel timetable" id="timetable">
+          <div class="panel-heading"><div><p class="eyebrow">YOUR SCHEDULE</p><h2>Today's classes</h2></div><a href="#timetable">View timetable ↗</a></div>
+          <div class="class-list">
+            <article class="class-item"><div class="class-time">09:00<small>10:00 AM</small></div><div class="class-color lavender"></div><div class="class-info"><strong>Engineering Mathematics</strong><small>Room 204 · Block A</small></div><span class="class-tag">Lecture</span></article>
+            <article class="class-item"><div class="class-time">10:15<small>11:15 AM</small></div><div class="class-color peach"></div><div class="class-info"><strong>Applied Physics</strong><small>Room 108 · Block B</small></div><span class="class-tag">Lecture</span></article>
+            <article class="class-item"><div class="class-time">12:00<small>01:00 PM</small></div><div class="class-color mint"></div><div class="class-info"><strong>Programming in C++</strong><small>Computer Lab 2</small></div><span class="class-tag lab-tag">Lab</span></article>
+            <article class="class-item"><div class="class-time">02:00<small>03:00 PM</small></div><div class="class-color blue"></div><div class="class-info"><strong>Essentials of AI</strong><small>Room 305 · Block A</small></div><span class="class-tag">Lecture</span></article>
+          </div>
+        </section>
+
+        <section class="panel goals">
+          <div class="panel-heading"><div><p class="eyebrow">STAY ON TRACK</p><h2>Daily study goals</h2></div><span class="target-label">3 goals</span></div>
+          <div class="goal-summary"><div class="goal-ring"><strong>2/3</strong><small>done</small></div><p><strong>Great progress!</strong><br><span>One more goal to go today.</span></p></div>
+          <ul class="goal-list">
+            <li><span class="check checked">✓</span><span class="done">Revise HTML basics</span></li>
+            <li><span class="check checked">✓</span><span class="done">Solve 2 coding problems</span></li>
+            <li><span class="check"></span><span>Review physics notes</span></li>
+          </ul>
+        </section>
+
+        <section class="panel assignments" id="assignments">
+          <div class="panel-heading"><div><p class="eyebrow">DON'T MISS OUT</p><h2>Upcoming assignments</h2></div><a href="#assignments">See all ↗</a></div>
+          <div class="assignment-list">
+            <article class="assignment-item"><div class="subject-icon ai-icon">AI</div><div class="assignment-info"><strong>Prompt Engineering Assignment</strong><small>Essentials of AI · 6 questions</small></div><span class="due soon">Tomorrow</span></article>
+            <article class="assignment-item"><div class="subject-icon math-icon">∑</div><div class="assignment-info"><strong>Linear Algebra Worksheet</strong><small>Mathematics · Unit 2</small></div><span class="due">24 Dec</span></article>
+            <article class="assignment-item"><div class="subject-icon physics-icon">ϕ</div><div class="assignment-info"><strong>Electromagnetics Numericals</strong><small>Applied Physics · Practice set</small></div><span class="due">26 Dec</span></article>
+          </div>
+        </section>
+
+        <section class="panel exams" id="exams">
+          <div class="panel-heading"><div><p class="eyebrow">PLAN AHEAD</p><h2>Upcoming exams</h2></div><span class="calendar-icon">▦</span></div>
+          <div class="exam-feature"><div class="exam-date"><strong>05</strong><small>JAN</small></div><div><strong>Engineering Mathematics</strong><small>Semester examination</small></div></div>
+          <div class="exam-countdown"><span>Days remaining</span><strong>15 <small>days</small></strong></div>
+          <div class="exam-line"><span></span></div>
+        </section>
+
+        <section class="panel notes" id="notes">
+          <div class="panel-heading"><div><p class="eyebrow">QUICK REMINDER</p><h2>My notes</h2></div><span class="note-icon">✎</span></div>
+          <div class="note-paper"><p>Things to remember</p><ul><li>Complete CSS layout practice</li><li>Push project to GitHub</li><li>Prepare for physics viva</li></ul><small>Last edited: Today</small></div>
+        </section>
+      </div>
+      <footer>Made for focused minds <span>✦</span> Student Hub · 2026</footer>
+    </main>
+  </div>
+</body>
+</html>
